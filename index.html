@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <h1>Foodies House</h1>
+        <ul class="navop" id="NavBar">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <div class="container" id="Home" style="background-image: url('images/b.jpg');">
+        <div class="card">
+            <h1>Welcome to Foodies House</h1>
+            <p>Where every bite tells a story — crafted with passion, seasoned with tradition, and served with love. Discover flavors that bring back memories and create new ones with every dish.</p>
+        </div>
+    </div>
+
+    <!-- About -->
+    <div class="container" style="background-image: url('images/img2.jpg');" id="About">
+        <div class="card">
+            <h1>About Foodies House</h1>
+            <p>
+                At Foodies House, we believe food is more than just a meal — it's an experience. From locally sourced ingredients to time-honored recipes, every dish is thoughtfully prepared to bring comfort, joy, and connection. Whether you're here for a quick bite
+                or a hearty feast, our goal is to make every visit memorable. Step into our kitchen, feel at home, and taste the love in every bite.
+            </p>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <div class="container" id="Services" style="background-color: white;">
+        <div class="services-section">
+            <h1>Our Specialties</h1>
+            <div class="services-grid">
+                <div class="service-item">
+                    <img src="images/burger.jpg" alt="Burger">
+                    <h3>Juicy Burgers</h3>
+                </div>
+                <div class="service-item">
+                    <img src="images/pasta.jpg" alt="Pasta">
+                    <h3>Italian Pasta</h3>
+                </div>
+                <div class="service-item">
+                    <img src="images/momo.jpg" alt="Momo">
+                    <h3>Steamed Momos</h3>
+                </div>
+                <div class="service-item">
+                    <img src="images/pizza.jpg" alt="Pizza">
+                    <h3>Cheesy Pizza</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="container contact-container" style="background-image: url('images/res.jpg');" id="Contact">
+        <div class="overlay"></div>
+        <div class="contact-content">
+
+            <!-- Left: Contact Info -->
+            <div class="contact-info-box">
+                <h1>Contact Us</h1>
+                <p>We’d love to hear from you! Reach out with questions, feedback, or just to say hello.</p>
+                <p><strong>📍 Address:</strong> 123 Foodie Street, Flavor Town</p>
+                <p><strong>📞 Phone:</strong> +123 456 7890</p>
+                <p><strong>✉️ Email:</strong> contact@foodieshouse.com</p>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <form action="#" method="post" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+
+    <footer>
+        <p> &copy; 2025 Foodies House. All rights reserved. </p>
+    </footer>
+</body>
+
+</html>

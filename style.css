@@ -1,0 +1,248 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+/* Navbar */
+
+nav {
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navop {
+    display: flex;
+}
+
+ul li {
+    margin-left: 20px;
+    list-style: none;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+ul li a:hover {
+    color: aqua;
+}
+
+
+/* General container styling */
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.452);
+}
+
+.card {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.102);
+    border: 1px solid rgba(255, 255, 255, 0.226);
+    padding: 40px;
+    width: 700px;
+    text-align: center;
+    border-radius: 1rem;
+    z-index: 1;
+}
+
+.card h1 {
+    font-size: 40px;
+    padding: 20px;
+}
+
+.card p {
+    font-size: 18px;
+    line-height: 1.8rem;
+}
+
+
+/* Services Section */
+
+.services-section {
+    text-align: center;
+    padding: 50px;
+    color: black;
+    z-index: 1;
+}
+
+.services-section h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.service-item {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.service-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.service-item h3 {
+    margin-top: 10px;
+}
+
+.service-item:hover {
+    transform: scale(1.05);
+}
+
+
+/* Footer */
+
+footer {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.85);
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 800px) {
+    .card {
+        width: 300px;
+    }
+}
+
+@media (max-width: 466px) {
+    .card {
+        width: 200px;
+        padding: 45px;
+    }
+}
+
+
+/* Contact Section */
+
+.contact-container {
+    position: relative;
+    padding: 50px 20px;
+}
+
+.contact-container .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    z-index: 1;
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+    color: white;
+}
+
+
+/* Left Info Box */
+
+.contact-info-box {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info-box h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contact-info-box p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+
+/* Contact Form */
+
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+}
+
+.contact-form button {
+    background-color: #ff9800;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #e68900;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column;
+    }
+}
